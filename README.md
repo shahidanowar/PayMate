@@ -35,7 +35,7 @@
 - Recent transactions list
 
 ### 💸 **Smart GPay Detection** (Android)
-- Automatically detects Google Pay transactions
+- Automatically detects Google Pay Closure to show overlay to add transactions
 - Native overlay for quick expense logging
 - Background service with minimal battery usage
 
